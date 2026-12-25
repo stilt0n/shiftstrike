@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 273">
+ <defs>
+  <linearGradient id="ice" x2="0" y2="1">
+   <stop stop-color="#fff"/><stop offset=".49" stop-color="#fff"/><stop offset=".5" stop-color="#cceaff"/><stop offset="1" stop-color="#fbffff"/>
+  </linearGradient>
+  <linearGradient id="flame" x2="0" y2="1">
+    <stop stop-color="#fff761"/><stop offset=".43" stop-color="#ffdf09"/><stop offset=".445" stop-color="#ffc305"/><stop offset="1" stop-color="#ff7d00"/>
+  </linearGradient>
+  <path id="s" d="M18 0H100L95 21H35L33 33H83L96 46L90 80L73 94H-4L1 72H58L60 59H10L-2 47L4 13Z"/>
+  <g id="upper" transform="translate(38 0) scale(1.09 1.04)">
+   <use href="#s"/>
+   <path d="M108 0H141L135 34H168L174 0H207L190 94H157L163 58H130L124 94H91Z
+    M215 0H248L231 94H198Z
+    M256 0H344L340 23H285L282 38H327L323 60H278L272 94H239Z
+    M350 0H445L441 24H410L397 94H364L377 24H346Z"/>
+  </g>
+  <g id="lower" transform="translate(0 104)">
+   <use href="#s"/>
+   <path fill-rule="evenodd" d="M106 0H197L193 23H164L151 94H119L132 23H102Z
+      M204 0H281L295 14L289 47L272 60L286 94H252L239 63H226L220 94H187Z
+      M233 22L230 42H257L261 22Z
+      M304 0H336L319 94H287Z
+      M344 0H376L370 35H376L408 0H446L399 48L430 94H391L368 58H365L359 94H327Z
+      M451 0H537L533 22H480L478 36H522L518 56H474L471 72H525L521 94H434Z"/>
+  </g>
+  <g id="type"><use href="#upper"/><use href="#lower"/></g>
+ </defs>
+ <g transform="translate(71 39) rotate(-4 250 100) skewX(-5)" stroke-linejoin="round">
+   <g fill="#081536" stroke="#081536" stroke-width="12">
+   <path d="M82 17L-20 22L83 30M28 41L-9 48L71 47M61 84L-27 99L58 101M10 125L-45 130L22 140M12 155L-64 164L11 166M82 210L445 221L490 205"/>
+   </g>
+   <use href="#type" stroke="#081536" fill="#091332" stroke-width="23" y="10"/>
+   <use href="#type" fill="#091332" stroke="#081536" stroke-width="22"/>
+   <path d="M32 24L-17 24L30 27M4 132L-42 132L3 135M-15 162L-58 163L-15 166" fill="#83f6ff"/>
+   <g fill="#183777" stroke="#163775" stroke-width="4"><use href="#upper" y="6"/><use href="#lower" y="6"/></g>
+   <use href="#upper" fill="#428ddd" y="5" stroke="#061536" stroke-width="3" paint-order="stroke"/>
+   <use href="#upper" fill="url(#ice)" stroke="#ffffff" stroke-width="1.4"/>
+   <use href="#lower" fill="#d73606" y="6" stroke="#091835" stroke-width="3" paint-order="stroke"/>
+   <use href="#lower" fill="url(#flame)" stroke="#fff272" stroke-width="1.45"/>
+   <path d="M52 15L65 3H146L69 6ZM12 118L21 106H97L27 110ZM405 107H440L438 110Z" fill="white"/>
+ </g>
+</svg>
